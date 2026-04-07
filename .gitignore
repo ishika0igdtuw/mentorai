@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+.env.local
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+build/
+dist/
+
+# Database & Large Files
+chroma_db/
+*.csv
+*.pdf
+*.docx
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.production
+.DS_Store
+node_modules/
